@@ -1,0 +1,68 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Testing
+.nyc_output
+.nycrc*
+
+# Production
+/build
+/dist
+/android/app/build
+/android/.gradle
+/ios/Pods
+/ios/Podfile.lock
+
+# Misc
+.DS_Store
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.gradle/
+*.iml
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+
+# React Native
+.watchman-ignore
+.eslintcache
+
+# Signing
+android/app/debug.keystore
+android/app/release.keystore
+
+# APK/AAB Output
+android/app/build/outputs/
+
+# Temporary files
+*.tmp
+*.bak
+*~

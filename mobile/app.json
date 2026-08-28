@@ -1,0 +1,37 @@
+{
+  "name": "Luminara",
+  "displayName": "Luminara - Language Learning",
+  "expo": {
+    "name": "Luminara",
+    "slug": "luminara",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.luminara.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.luminara",
+      "versionCode": 1,
+      "permissions": [
+        "INTERNET",
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "useNextNotificationApi": true
+    },
+    "scheme": "luminara",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
