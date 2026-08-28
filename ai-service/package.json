@@ -1,0 +1,32 @@
+{
+  "name": "luminara-ai-service",
+  "version": "1.0.0",
+  "description": "Luminara AI Service for NLP, Translation, and Adaptive Learning",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "openai": "^3.2.1",
+    "@google-cloud/speech": "^5.3.0",
+    "@google-cloud/text-to-speech": "^5.3.0",
+    "@google-cloud/translate": "^7.1.0",
+    "@google-cloud/language": "^5.3.0",
+    "tensorflow-js": "^4.7.0",
+    "axios": "^1.4.0",
+    "dotenv": "^16.0.3",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "redis": "^4.6.5",
+    "winston": "^3.8.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20",
+    "jest": "^29.5.0",
+    "supertest": "^6.3.3"
+  }
+}
