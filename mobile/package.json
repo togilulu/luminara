@@ -1,0 +1,32 @@
+{
+  "name": "luminara-mobile",
+  "version": "1.0.0",
+  "description": "Luminara Mobile Application (React Native)",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "eject": "expo eject",
+    "test": "jest"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-native": "^0.71.0",
+    "expo": "^48.0.0",
+    "expo-av": "^13.2.0",
+    "expo-speech": "^11.2.0",
+    "expo-notifications": "^0.17.0",
+    "@react-navigation/native": "^6.0.0",
+    "@react-navigation/bottom-tabs": "^6.4.0",
+    "redux": "^4.2.1",
+    "react-redux": "^8.1.1",
+    "axios": "^1.4.0",
+    "firebase": "^9.23.0"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0",
+    "@testing-library/react-native": "^11.5.0"
+  }
+}
